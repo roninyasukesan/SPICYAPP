@@ -1,0 +1,78 @@
+import type { VideoRoom, ChatMessage } from "@/types/video-chat"
+
+export const mockVideoRooms: VideoRoom[] = [
+  {
+    id: "1",
+    name: "Isabella's Private Room",
+    hostId: "1",
+    hostName: "Isabella Santos",
+    isPrivate: true,
+    price: 50,
+    viewers: 12,
+    isLive: true,
+    thumbnail: "/placeholder.svg?height=200&width=300",
+    duration: "45:23",
+    tags: ["Premium", "Private", "VIP"],
+  },
+  {
+    id: "2",
+    name: "Valentina Live Show",
+    hostId: "3",
+    hostName: "Valentina Costa",
+    isPrivate: false,
+    viewers: 89,
+    isLive: true,
+    thumbnail: "/placeholder.svg?height=200&width=300",
+    duration: "1:23:45",
+    tags: ["Live", "Interactive", "Hot"],
+  },
+  {
+    id: "3",
+    name: "Sophia's Exclusive",
+    hostId: "2",
+    hostName: "Sophia Lima",
+    isPrivate: true,
+    price: 75,
+    viewers: 5,
+    isLive: true,
+    thumbnail: "/placeholder.svg?height=200&width=300",
+    duration: "28:12",
+    tags: ["Exclusive", "Premium", "Intimate"],
+  },
+]
+
+export const mockChatMessages: ChatMessage[] = [
+  {
+    id: "1",
+    userId: "user1",
+    username: "João123",
+    message: "Oi linda! Como você está?",
+    timestamp: "20:30",
+    type: "message",
+  },
+  {
+    id: "2",
+    userId: "user2",
+    username: "Carlos_SP",
+    message: "Você está incrível hoje! 😍",
+    timestamp: "20:31",
+    type: "message",
+  },
+  {
+    id: "3",
+    userId: "user3",
+    username: "Ricardo_RJ",
+    message: "💰 Enviou R$ 25 de gorjeta",
+    timestamp: "20:32",
+    type: "tip",
+    amount: 25,
+  },
+  {
+    id: "4",
+    userId: "system",
+    username: "Sistema",
+    message: "Pedro_BH entrou na sala",
+    timestamp: "20:33",
+    type: "system",
+  },
+]
